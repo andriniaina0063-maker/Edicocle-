@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang=”fr”>
+<head>
+    <meta charset=”UTF-8”>
+    <meta name=”viewport” content=”width=device-width, initial-scale=1.0”>
+    <title>Inscription - Edicoclé</title>
+    <link rel=”stylesheet” href=”style.css”>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .formulaire {
+            max-width: 500px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #123c69;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 7px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 22px;
+            background: #123c69;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #0b2948;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class=”formulaire”>
+
+    <h1>Inscription Edicoclé</h1>
+
+    <p>Remplissez ce formulaire pour rejoindre notre plateforme éducative.</p>
+
+    <form action=”#” method=”post”>
+
+        <label>Nom :</label>
+        <input type=”text” name=”nom” required>
+
+        <label>Prénom :</label>
+        <input type=”text” name=”prenom” required>
+
+        <label>Adresse e-mail :</label>
+        <input type=”email” name=”email” required>
+
+        <label>Numéro de téléphone :</label>
+        <input type=”tel” name=”telephone” required>
+
+        <label>Niveau d’étude :</label>
+        <select name=”niveau” required>
+            <option value=””>Choisir votre niveau</option>
+            <option>Collège</option>
+            <option>Lycée</option>
+            <option>Université</option>
+            <option>Autre</option>
+        </select>
+
+        <label>Mot de passe :</label>
+        <input type=”password” name=”password” minlength=”8” required>
+
+        <label>Confirmer le mot de passe :</label>
+        <input type=”password” name=”confirmation” minlength=”8” required>
+
+        <button type=”submit”>Créer mon compte</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
+

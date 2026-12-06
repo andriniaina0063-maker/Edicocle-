@@ -1,0 +1,76 @@
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 18px;
+
+}
+
+h1{
+    background-color: gray;
+    text-align: center;
+    font-size: 36px;
+    color: red
+}
+
+h2{
+    font-size: 28px;
+    color: blue;;
+}
+
+h3 {
+    font-size: 23px;
+    color: rgb(255, 0, 221);
+}
+h4 {
+    font-size: 19px;
+    color: rgb(9, 211, 36);
+}
+
+.contenu-cours {
+    max-width : 1100px;
+    margin: 35px auto;
+    padding: 35;
+    background-color:white ;
+    border-radius: 10px;
+
+}
+.partie,.chapitre {
+    text-align: center;
+}
+
+/* REPONSIVE : TELEPHONE */
+
+@media (max-width : 600px) {
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+    h4 {
+        font-size: 18px;
+    }
+
+    p{
+        font-size: 17px;
+        line-height: 1.7;
+        text-align: justify;
+    }
+     
+    body{
+        font-size: 17 px;
+    }
+
+    .contenu-cours {
+        margin: 10px;
+        padding: 18px;
+    }
+}
